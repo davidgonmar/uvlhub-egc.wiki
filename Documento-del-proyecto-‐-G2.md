@@ -6,6 +6,15 @@
 - **Curso Escolar**: 2024/2025  
 - **Asignatura**: Evolución y Gestión de la Configuración
 
+| **Miembro**                               | **Implicación** |
+|-------------------------------------------|-----------------|
+| Vento Conesa, Adriana                     | 10              |
+| Meana Iturri, Claudia                     | 10              |
+| Pérez Gutiérrez, Lucía                    | 10              |
+| García Martínez, Carlos                   | 10              |
+| García Sebastián, Javier                  | 10              |
+| Barrera Garrancho, María del Carmen       | 10              |
+
 ## Índice
 
 1. [Indicadores del Proyecto](#indicadores-del-proyecto)  
@@ -59,15 +68,6 @@ El presente documento tiene como objetivo sintetizar los aspectos clave del proy
 | [Pérez Gutiérrez, Lucía](https://github.com/LuciaPG)                | 65    | 57      | +1664 -939   | 18   | 10     | Improve UI: changes in the position of elements to make  the html view for dataset more familiar to new users  |
 | [Vento Conesa, Adriana](https://github.com/adrvencon)               | 67    | 72      | +2672 -986  | 18 | 6 | Remember My Password: creation of a functionality that allows users to modify their passwords in case of forgetfulness or other reasons. |
 | **TOTAL**                                       | 375   | 329     | +11737 -4902  | 93  | 43    | It has been a challenging task, but it was accomplished with great success.|
-
-| **Miembro**                               | **Implicación** |
-|-------------------------------------------|-----------------|
-| Vento Conesa, Adriana                     | 10              |
-| Meana Iturri, Claudia                     | 10              |
-| Pérez Gutiérrez, Lucía                    | 10              |
-| García Martínez, Carlos                   | 10              |
-| García Sebastián, Javier                  | 10              |
-| Barrera Garrancho, María del Carmen       | 10              |
 
 A continuación se detallan las fuentes para obtener las métricas clave del proyecto:
 
